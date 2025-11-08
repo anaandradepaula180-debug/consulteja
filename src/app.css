@@ -1,0 +1,118 @@
+/* Fundo escuro moderno */
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+  color: #e6e6e6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Container */
+.container {
+  width: 100%;
+  max-width: 600px;
+  padding: 40px 25px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+}
+
+/* Título */
+.titulo {
+  font-size: 28px;
+  margin: 0;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+/* Card de digitação */
+.card-input {
+  width: 100%;
+  max-width: 450px;
+
+  background: rgba(255, 255, 255, 0.07);
+  padding: 30px;
+  border-radius: 18px;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Input */
+.input {
+  padding: 12px;
+  width: 100%;
+  max-width: 320px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  border-radius: 8px;
+  background: #2a2a2a;
+  color: #ffffff;
+}
+
+/* Botão */
+.btn {
+  padding: 12px 25px;
+  font-size: 16px;
+  background: #00b894;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn:hover {
+  background: #009f80;
+}
+
+/* Último código */
+.ultimo-codigo {
+  font-size: 17px;
+  opacity: 0.9;
+  margin-top: 5px;
+}
+
+/* Card do produto */
+.card-produto {
+  width: 100%;
+  max-width: 450px;
+
+  background: rgba(255, 255, 255, 0.09);
+  padding: 25px;
+  border-radius: 18px;
+  backdrop-filter: blur(5px);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.45);
+
+  color: #ffffff;
+  animation: fadeIn 0.4s ease-in-out;
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: left;
+}
+
+/* Texto de erro */
+.erro {
+  color: #ff6b6b;
+  font-size: 18px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* Animação */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
